@@ -1,0 +1,12 @@
+NOIRE-PERFUME/
+│
+├── index.html
+├── signup.html
+├── login.html
+├── dashboard.html
+├── script.js
+│
+└── images/
+    ├── perfume1.jpg
+    ├── perfume2.jpg
+    └── perfume3.jpg
