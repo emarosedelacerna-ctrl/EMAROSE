@@ -1,0 +1,27 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My JavaScript</title>
+</head>
+<body>
+
+    <h1>My First JavaScript</h1>
+
+    <input type="text" id="name" placeholder="Enter your name">
+
+    <button onclick="greet()">Submit</button>
+
+    <h2 id="result"></h2>
+
+    <script>
+        function greet() {
+            let name = document.getElementById("name").value;
+
+            document.getElementById("result").innerHTML =
+                "Hello, " + name + "! Welcome!";
+        }
+    </script>
+
+</body>
+</html>
