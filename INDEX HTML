@@ -1,0 +1,443 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NOIRÉ | Luxury Perfume</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #f8f5ef;
+  color: #171511;
+  font-family: 'DM Sans', sans-serif;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+}
+
+.logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 34px;
+  letter-spacing: 7px;
+  font-weight: bold;
+}
+
+nav ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+nav a {
+  text-decoration: none;
+  color: #222;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.signup {
+  background: #171511;
+  color: white;
+  padding: 13px 25px;
+}
+
+.hero {
+  min-height: 650px;
+  display: flex;
+  align-items: center;
+  padding: 80px 10%;
+  color: white;
+  background:
+  linear-gradient(90deg,rgba(0,0,0,.85),rgba(0,0,0,.15)),
+  url('https://images.unsplash.com/photo-1594035910387-fea47794261f?w=1800')
+  center/cover;
+}
+
+.hero-content {
+  max-width: 600px;
+}
+
+.eyebrow {
+  color: #d7b77b;
+  letter-spacing: 5px;
+  font-size: 12px;
+}
+
+h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(60px, 9vw, 100px);
+  font-weight: 400;
+  line-height: .95;
+  margin: 25px 0;
+}
+
+.hero p {
+  color: #ddd;
+  line-height: 2;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  background: #c7a36a;
+  color: #171511;
+  padding: 17px 30px;
+  text-decoration: none;
+  font-size: 11px;
+  letter-spacing: 2px;
+  transition: .3s;
+}
+
+.btn:hover {
+  background: white;
+}
+
+.section {
+  padding: 100px 9%;
+  text-align: center;
+}
+
+.section-label {
+  color: #a47b3c;
+  letter-spacing: 4px;
+  font-size: 11px;
+  margin-bottom: 15px;
+}
+
+h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 55px;
+  font-weight: 400;
+  margin-bottom: 20px;
+}
+
+.intro {
+  color: #777;
+  max-width: 530px;
+  margin: 0 auto 50px;
+  line-height: 2;
+  font-size: 14px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 30px;
+}
+
+.product img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  transition: .4s;
+}
+
+.product {
+  overflow: hidden;
+}
+
+.product img:hover {
+  transform: scale(1.04);
+}
+
+.product h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 28px;
+  margin-top: 20px;
+}
+
+.product p {
+  color: #888;
+  font-size: 11px;
+  margin: 10px 0;
+  letter-spacing: 1px;
+}
+
+.price {
+  font-size: 15px;
+  margin-bottom: 15px;
+}
+
+.buy {
+  display: inline-block;
+  color: #a47b3c;
+  text-decoration: none;
+  font-size: 11px;
+  border-bottom: 1px solid #a47b3c;
+  padding-bottom: 5px;
+}
+
+.story {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #171511;
+  color: white;
+}
+
+.story img {
+  width: 100%;
+  height: 100%;
+  min-height: 500px;
+  object-fit: cover;
+}
+
+.story-content {
+  padding: 90px 12%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.story-content p {
+  color: #bbb;
+  line-height: 2;
+  margin-bottom: 30px;
+  font-size: 14px;
+}
+
+.testimonial {
+  background: #eee8dc;
+  padding: 100px 10%;
+  text-align: center;
+}
+
+.quote {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 35px;
+  max-width: 750px;
+  margin: 30px auto;
+}
+
+footer {
+  background: #171511;
+  color: white;
+  padding: 55px;
+  text-align: center;
+}
+
+footer p {
+  color: #999;
+  font-size: 12px;
+  margin-top: 15px;
+}
+
+@media(max-width:768px) {
+  nav {
+    padding: 20px 5%;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  nav ul {
+    display: none;
+  }
+
+  .hero {
+    min-height: 550px;
+    padding: 50px 7%;
+  }
+
+  .products {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .product img {
+    height: 400px;
+  }
+
+  .story {
+    grid-template-columns: 1fr;
+  }
+
+  .story img {
+    height: 350px;
+    min-height: 350px;
+  }
+
+  .story-content {
+    padding: 60px 8%;
+  }
+
+  h2 {
+    font-size: 43px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+  <div class="logo">NOIRÉ.</div>
+
+  <ul>
+    <li><a href="#home">HOME</a></li>
+    <li><a href="#collection">COLLECTION</a></li>
+    <li><a href="#story">ABOUT</a></li>
+    <li><a href="#contact">CONTACT</a></li>
+  </ul>
+
+  <a href="signup.html" class="signup">SIGN UP</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-content">
+
+    <div class="eyebrow">
+      THE ART OF LUXURY FRAGRANCE
+    </div>
+
+    <h1>
+      Leave a<br>
+      Lasting<br>
+      Impression.
+    </h1>
+
+    <p>
+      More than a fragrance. A signature.
+      Discover captivating scents crafted
+      for those who dare to be unforgettable.
+    </p>
+
+    <a href="#collection" class="btn">
+      SHOP COLLECTION →
+    </a>
+
+  </div>
+</section>
+
+<!-- COLLECTION -->
+<section class="section" id="collection">
+
+  <div class="section-label">
+    OUR SIGNATURE SCENTS
+  </div>
+
+  <h2>Find Your Signature</h2>
+
+  <p class="intro">
+    Every fragrance tells a story.
+    Discover your perfect scent and make
+    every moment unforgettable.
+  </p>
+
+  <div class="products">
+
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?w=800" alt="Midnight Oud perfume">
+
+      <h3>Midnight Oud</h3>
+      <p>WOODY · MYSTERIOUS · INTENSE</p>
+      <div class="price">$89.00</div>
+      <a href="signup.html" class="buy">SHOP NOW</a>
+    </div>
+
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=800" alt="Golden Bloom perfume">
+
+      <h3>Golden Bloom</h3>
+      <p>FLORAL · ELEGANT · RADIANT</p>
+      <div class="price">$95.00</div>
+      <a href="signup.html" class="buy">SHOP NOW</a>
+    </div>
+
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=800" alt="Velvet Essence perfume">
+
+      <h3>Velvet Essence</h3>
+      <p>WARM · SENSUAL · TIMELESS</p>
+      <div class="price">$105.00</div>
+      <a href="signup.html" class="buy">SHOP NOW</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="story" id="story">
+
+  <img
+    src="https://images.unsplash.com/photo-1595425970377-c9703cf48b6d?w=1000"
+    alt="Luxury perfume collection">
+
+  <div class="story-content">
+
+    <div class="section-label">
+      THE NOIRÉ EXPERIENCE
+    </div>
+
+    <h2>Crafted to Be Remembered.</h2>
+
+    <p>
+      We believe fragrance is an invisible
+      expression of individuality.
+
+      Inspired by timeless elegance and crafted
+      with passion, every NOIRÉ scent is designed
+      to leave an unforgettable impression.
+    </p>
+
+    <a href="#collection" class="btn">
+      EXPLORE OUR WORLD
+    </a>
+
+  </div>
+</section>
+
+<!-- TESTIMONIAL -->
+<section class="testimonial">
+
+  <div class="section-label">
+    CUSTOMER EXPERIENCE
+  </div>
+
+  <h2>Words That Linger</h2>
+
+  <div class="quote">
+    "A beautiful fragrance that feels like
+    confidence in a bottle. Absolutely unforgettable."
+  </div>
+
+  <p>— A HAPPY CUSTOMER</p>
+
+</section>
+
+<!-- FOOTER -->
+<footer id="contact">
+
+  <div class="logo">NOIRÉ.</div>
+
+  <p>THE ART OF BEING UNFORGETTABLE.</p>
+
+  <p>Instagram · Facebook · Contact Us</p>
+
+  <p>© 2026 NOIRÉ. ALL RIGHTS RESERVED.</p>
+
+  <p>
+    <a href="signup.html" style="color:#c7a36a">
+      CREATE YOUR ACCOUNT
+    </a>
+  </p>
+
+</footer>
+
+</body>
+</html>
